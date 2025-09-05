@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic toc tio game </title>
+    
+    
+  <link rel="stylesheet" href="style.css" />
+    
+
+</head>
+<body>
+    <div class="container">
+        <h1>TIC TAC TOY </h1>
+
+        <div class="score">
+         <div clas="score-itam score-x">
+            <div>player X</div>
+            <div id="score-x">0</div>
+
+         </div>
+         <div class="score-itam score-tie">
+            <div>ties</div>
+            <div id="score-ties">0</div>
+
+            
+         </div> 
+         <div class="score-itam score-0">
+            <div>player 0</div>
+            <div id="score-0">0</div>
+
+         </div>  
+
+        </div>
+        <div class="game-info">
+            <span>current player:<span class="current player" id="current player">X</span></span>
+            <div class="game-board" id="game-board">
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+            </div>
+            <div class="controls">
+                <button class="reset-btn" onclick="resetGame()">new Game</button> 
+                <button class="reset-btn" onclick="resetGame()">reset scores</button>
+            </div>
+        </div>   
+    </div>
+     <script src="script.js"></script>
+</body>
+</html>
